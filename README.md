@@ -7,22 +7,6 @@
   <img src="https://komarev.com/ghpvc/?username=dasshuvajit&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
 </div>
 
-## 🙋 About me
-
-<!-- TODO: fill these in -->
-- 🔭 I'm currently working on **...**
-- 🌱 I'm currently learning **...**
-- 🤝 I'm open to **...** (e.g. collaborating on open source, freelance work, new roles)
-- ⚡ Fun fact: **...**
-
-## 🚀 Featured projects
-
-<!-- TODO: replace with 2–4 of your best repos -->
-| Project | Description | Tech |
-| --- | --- | --- |
-| [project-one](https://github.com/dasshuvajit/project-one) | One-line description of what it does | NestJS, PostgreSQL |
-| [project-two](https://github.com/dasshuvajit/project-two) | One-line description of what it does | Kotlin, Firebase |
-
 ## 🛠 Languages and tools
 
 **Backend**<br/>
