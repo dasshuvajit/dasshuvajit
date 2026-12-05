@@ -44,6 +44,9 @@
 ## 📊 GitHub stats
 
 <div align="center">
+  <img src="./profile/stats.svg" height="165" alt="GitHub stats" />
+  <img src="./profile/top-langs.svg" height="165" alt="Top languages" />
+  <br/>
   <img src="https://streak-stats.demolab.com?user=dasshuvajit&theme=dracula" height="165" alt="GitHub streak" />
 </div>
 
