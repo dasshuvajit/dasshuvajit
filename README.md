@@ -3,8 +3,6 @@
 
   <h1>Hi 👋, I'm Shuvajit Das</h1>
   <h3>A passionate mobile and backend developer from Bangladesh</h3>
-
-  <img src="https://komarev.com/ghpvc/?username=dasshuvajit&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
 </div>
 
 ## 🛠 Languages and tools
