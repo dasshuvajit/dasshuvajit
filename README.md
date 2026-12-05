@@ -32,12 +32,6 @@
 <img src="https://cdn.jsdelivr.net/npm/devicon/icons/azure/azure-original.svg" height="30" alt="Azure" title="Azure" />
 <img src="https://cdn.jsdelivr.net/npm/devicon/icons/docker/docker-original.svg" height="30" alt="Docker" title="Docker" />
 <img src="https://cdn.jsdelivr.net/npm/devicon/icons/nginx/nginx-original.svg" height="30" alt="Nginx" title="Nginx" />
-<img src="https://cdn.jsdelivr.net/npm/devicon/icons/linux/linux-original.svg" height="30" alt="Linux" title="Linux" />
-
-**Other**<br/>
-<img src="https://cdn.jsdelivr.net/npm/devicon/icons/git/git-original.svg" height="30" alt="Git" title="Git" />
-<img src="https://cdn.jsdelivr.net/npm/devicon/icons/selenium/selenium-original.svg" height="30" alt="Selenium" title="Selenium" />
-<img src="https://cdn.jsdelivr.net/npm/devicon/icons/figma/figma-original.svg" height="30" alt="Figma" title="Figma" />
 
 ## 📊 GitHub stats
 
