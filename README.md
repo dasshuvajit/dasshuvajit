@@ -10,51 +10,42 @@
 ## 🛠 Languages and tools
 
 **Backend**<br/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="Node.js" title="Node.js" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" height="30" alt="NestJS" title="NestJS" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="TypeScript" title="TypeScript" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="30" alt="PHP" title="PHP" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="30" alt="Laravel" title="Laravel" />
+<img src="https://cdn.jsdelivr.net/npm/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="Node.js" title="Node.js" />
+<img src="https://cdn.jsdelivr.net/npm/devicon/icons/nestjs/nestjs-original.svg" height="30" alt="NestJS" title="NestJS" />
+<img src="https://cdn.jsdelivr.net/npm/devicon/icons/typescript/typescript-original.svg" height="30" alt="TypeScript" title="TypeScript" />
+<img src="https://cdn.jsdelivr.net/npm/devicon/icons/php/php-original.svg" height="30" alt="PHP" title="PHP" />
+<img src="https://cdn.jsdelivr.net/npm/devicon/icons/laravel/laravel-original.svg" height="30" alt="Laravel" title="Laravel" />
 
 **Mobile**<br/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="30" alt="Android" title="Android" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="30" alt="Kotlin" title="Kotlin" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="Java" title="Java" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="30" alt="Firebase" title="Firebase" />
+<img src="https://cdn.jsdelivr.net/npm/devicon/icons/android/android-original.svg" height="30" alt="Android" title="Android" />
+<img src="https://cdn.jsdelivr.net/npm/devicon/icons/kotlin/kotlin-original.svg" height="30" alt="Kotlin" title="Kotlin" />
+<img src="https://cdn.jsdelivr.net/npm/devicon/icons/java/java-original.svg" height="30" alt="Java" title="Java" />
+<img src="https://cdn.jsdelivr.net/npm/devicon/icons/firebase/firebase-plain.svg" height="30" alt="Firebase" title="Firebase" />
 
 **Databases**<br/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="MySQL" title="MySQL" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="PostgreSQL" title="PostgreSQL" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="30" alt="SQLite" title="SQLite" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="30" alt="Redis" title="Redis" />
+<img src="https://cdn.jsdelivr.net/npm/devicon/icons/mysql/mysql-original.svg" height="30" alt="MySQL" title="MySQL" />
+<img src="https://cdn.jsdelivr.net/npm/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="PostgreSQL" title="PostgreSQL" />
+<img src="https://cdn.jsdelivr.net/npm/devicon/icons/sqlite/sqlite-original.svg" height="30" alt="SQLite" title="SQLite" />
+<img src="https://cdn.jsdelivr.net/npm/devicon/icons/redis/redis-original.svg" height="30" alt="Redis" title="Redis" />
 
 **Cloud & DevOps**<br/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="30" alt="AWS" title="AWS" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="30" alt="Google Cloud" title="Google Cloud" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="30" alt="Azure" title="Azure" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="Docker" title="Docker" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" height="30" alt="Nginx" title="Nginx" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="30" alt="Linux" title="Linux" />
+<img src="https://cdn.jsdelivr.net/npm/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="30" alt="AWS" title="AWS" />
+<img src="https://cdn.jsdelivr.net/npm/devicon/icons/googlecloud/googlecloud-original.svg" height="30" alt="Google Cloud" title="Google Cloud" />
+<img src="https://cdn.jsdelivr.net/npm/devicon/icons/azure/azure-original.svg" height="30" alt="Azure" title="Azure" />
+<img src="https://cdn.jsdelivr.net/npm/devicon/icons/docker/docker-original.svg" height="30" alt="Docker" title="Docker" />
+<img src="https://cdn.jsdelivr.net/npm/devicon/icons/nginx/nginx-original.svg" height="30" alt="Nginx" title="Nginx" />
+<img src="https://cdn.jsdelivr.net/npm/devicon/icons/linux/linux-original.svg" height="30" alt="Linux" title="Linux" />
 
 **Other**<br/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="Git" title="Git" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg" height="30" alt="Selenium" title="Selenium" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="30" alt="Figma" title="Figma" />
+<img src="https://cdn.jsdelivr.net/npm/devicon/icons/git/git-original.svg" height="30" alt="Git" title="Git" />
+<img src="https://cdn.jsdelivr.net/npm/devicon/icons/selenium/selenium-original.svg" height="30" alt="Selenium" title="Selenium" />
+<img src="https://cdn.jsdelivr.net/npm/devicon/icons/figma/figma-original.svg" height="30" alt="Figma" title="Figma" />
 
 ## 📊 GitHub stats
 
-<!-- These use the shared public servers, which are sometimes rate-limited.
-     For reliability, deploy your own copy of github-readme-stats on Vercel and swap the domain below. -->
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dasshuvajit&show_icons=true&include_all_commits=true&theme=dracula" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=dasshuvajit&layout=compact&langs_count=6&theme=dracula" height="165" alt="Top languages" />
-  <br/>
   <img src="https://streak-stats.demolab.com?user=dasshuvajit&theme=dracula" height="165" alt="GitHub streak" />
 </div>
-
-### 🏆 GitHub trophies
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=dasshuvajit&theme=dracula&column=7)](https://github.com/ryo-ma/github-profile-trophy)
 
 ## 📫 Connect with me
 
