@@ -50,6 +50,12 @@
   <img src="https://streak-stats.demolab.com?user=dasshuvajit&theme=dracula" height="165" alt="GitHub streak" />
 </div>
 
+### 🏆 GitHub trophies
+
+<div align="center">
+  <img src="./profile/trophy.svg" alt="GitHub trophies" />
+</div>
+
 ## 📫 Connect with me
 
 <a href="https://www.linkedin.com/in/shuvajitdas" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white&style=for-the-badge" height="30" alt="LinkedIn" /></a>
